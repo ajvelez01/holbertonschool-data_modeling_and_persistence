@@ -1,3 +1,4 @@
 - `0-create_table.sql`: creates the books table with id as primary key; title, author, genre, price, stock and published_year are NOT NULL.
 - `1-insert_data.sql`: inserts the five books (ids 1 to 5) into the books table, with explicit column names.
 - `2-select_all.sql`: retrieves all columns and all rows from the books table.
+- `3-select_columns.sql`: retrieves only the title and price columns from the books table.
