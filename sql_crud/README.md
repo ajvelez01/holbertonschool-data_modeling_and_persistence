@@ -6,3 +6,6 @@
 - `4-filter_by_price.sql`: returns title and price of books priced above 20.
 - `4-filter_with_and.sql`: returns title and price of Tech books priced above 30.
 - `4-filter_with_or.sql`: returns title and genre of Fantasy books or books priced below 10.
+- `5-update_by_id.sql`: sets the price of the book with id 3 to 35.00.
+- `5-update_by_condition.sql`: increases stock by 5 for books published before 2000.
+- `5-update_with_and.sql`: reduces by 10% the price of Tech books with stock greater than 5.
