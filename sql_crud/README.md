@@ -2,3 +2,7 @@
 - `1-insert_data.sql`: inserts the five books (ids 1 to 5) into the books table, with explicit column names.
 - `2-select_all.sql`: retrieves all columns and all rows from the books table.
 - `3-select_columns.sql`: retrieves only the title and price columns from the books table.
+- `4-filter_by_genre.sql`: returns title and author of books with genre Tech.
+- `4-filter_by_price.sql`: returns title and price of books priced above 20.
+- `4-filter_with_and.sql`: returns title and price of Tech books priced above 30.
+- `4-filter_with_or.sql`: returns title and genre of Fantasy books or books priced below 10.
