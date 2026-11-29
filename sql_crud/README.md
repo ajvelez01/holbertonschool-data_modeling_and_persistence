@@ -9,3 +9,6 @@
 - `5-update_by_id.sql`: sets the price of the book with id 3 to 35.00.
 - `5-update_by_condition.sql`: increases stock by 5 for books published before 2000.
 - `5-update_with_and.sql`: reduces by 10% the price of Tech books with stock greater than 5.
+- `6-delete_by_id.sql`: deletes the row with id 8 from the books table.
+- `6-delete_by_condition.sql`: deletes all books with stock equal to 0.
+- `6-delete_with_and.sql`: deletes books published before 1950 with a price below 9.
