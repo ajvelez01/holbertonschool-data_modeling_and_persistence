@@ -1,1 +1,1 @@
-- `0-create_table.sql`: creates the books table with id as primary key, NOT NULL on title, author, price and stock.
+- `0-create_table.sql`: creates the books table with id as primary key; title, author, genre, price, stock and published_year are NOT NULL.
