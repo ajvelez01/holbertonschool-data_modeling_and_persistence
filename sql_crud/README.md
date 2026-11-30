@@ -12,3 +12,7 @@
 - `6-delete_by_id.sql`: deletes the row with id 8 from the books table.
 - `6-delete_by_condition.sql`: deletes all books with stock equal to 0.
 - `6-delete_with_and.sql`: deletes books published before 1950 with a price below 9.
+- `7-order_by_price_asc.sql`: returns title and price of all books, ordered by price ascending.
+- `7-order_by_year_desc.sql`: returns title and published_year of all books, ordered by year descending.
+- `7-limit_results.sql`: returns title and price of the 3 cheapest books.
+- `7-order_and_limit.sql`: returns title and stock of the 5 books with the highest stock.
