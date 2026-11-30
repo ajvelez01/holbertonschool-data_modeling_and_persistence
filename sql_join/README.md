@@ -1,0 +1,1 @@
+- `1-books-with-authors.sql`: returns each book title with its author name, using INNER JOIN, ordered by title.
