@@ -21,3 +21,7 @@
 - `8-max_stock.sql`: returns the maximum stock value.
 - `8-total_stock.sql`: returns the total units available (sum of stock).
 - `8-min_price.sql`: returns the minimum price.
+- `9-count_by_genre.sql`: returns each genre and the number of books in it.
+- `9-average_price_by_genre.sql`: returns each genre and the average price of its books.
+- `9-total_stock_by_genre.sql`: returns each genre and the total stock of its books.
+- `9-count_by_author.sql`: returns each author and the number of books they wrote.
