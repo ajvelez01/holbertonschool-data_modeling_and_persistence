@@ -3,4 +3,4 @@
 - `3-students-and-courses.sql`: returns each student name with the title of each course they are enrolled in, using INNER JOINs through enrollments, ordered by student and course.
 - `4-courses-and-students.sql`: returns every course title with each enrolled student name, using LEFT JOINs through enrollments, so courses without students appear with NULL; ordered by course and student.
 - `5-students-with-enrollments.sql`: returns the names of students enrolled in at least one course, using a subquery with IN, ordered by name.
-- `6-courses-above-average.sql`: returns the titles of courses whose enrollment count is above the average enrollment count across all courses, ordered by title.
+- `6-courses-above-average.sql`: returns the titles of courses whose enrollment count is above the average enrollment count across courses with at least one enrollment, ordered by title.

@@ -7,7 +7,7 @@ HAVING COUNT(e.student_id) > (
     FROM (
         SELECT COUNT(e2.student_id) AS total
         FROM courses AS c2
-        LEFT JOIN enrollments AS e2 ON e2.course_id = c2.id
+        INNER JOIN enrollments AS e2 ON e2.course_id = c2.id
         GROUP BY c2.id
     )
 )
