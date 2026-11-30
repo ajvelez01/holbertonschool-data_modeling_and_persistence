@@ -16,3 +16,8 @@
 - `7-order_by_year_desc.sql`: returns title and published_year of all books, ordered by year descending.
 - `7-limit_results.sql`: returns title and price of the 3 cheapest books.
 - `7-order_and_limit.sql`: returns title and stock of the 5 books with the highest stock.
+- `8-count_books.sql`: returns the total number of books.
+- `8-average_price.sql`: returns the average price of the books.
+- `8-max_stock.sql`: returns the maximum stock value.
+- `8-total_stock.sql`: returns the total units available (sum of stock).
+- `8-min_price.sql`: returns the minimum price.
