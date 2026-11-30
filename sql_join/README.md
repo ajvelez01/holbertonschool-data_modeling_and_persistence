@@ -2,3 +2,4 @@
 - `2-authors-with-books.sql`: returns every author name with each of their book titles, including authors without books (LEFT JOIN), ordered by author name and title.
 - `3-students-and-courses.sql`: returns each student name with the title of each course they are enrolled in, using INNER JOINs through enrollments, ordered by student and course.
 - `4-courses-and-students.sql`: returns every course title with each enrolled student name, using LEFT JOINs through enrollments, so courses without students appear with NULL; ordered by course and student.
+- `5-students-with-enrollments.sql`: returns the names of students enrolled in at least one course, using a subquery with IN, ordered by name.
