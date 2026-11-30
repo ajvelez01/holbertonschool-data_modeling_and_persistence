@@ -25,3 +25,9 @@
 - `9-average_price_by_genre.sql`: returns each genre and the average price of its books.
 - `9-total_stock_by_genre.sql`: returns each genre and the total stock of its books.
 - `9-count_by_author.sql`: returns each author and the number of books they wrote.
+- `10-select_tech_books.sql`: returns title, price and stock of Tech books published in or after 2000.
+- `10-increase_stock.sql`: adds 3 units to every book with fewer than 5 units in stock.
+- `10-delete_zero_stock.sql`: deletes books with no units in stock.
+- `10-cheapest_available.sql`: returns title and price of the 4 cheapest books in stock, cheapest first.
+- `10-stock_by_genre.sql`: returns each genre and its total units in stock.
+- `10-average_price_by_genre.sql`: returns each genre and the average price of its books.
