@@ -1,0 +1,1 @@
+- `0-normalized_schema.sql`: normalized schema (instructors, courses, students, enrollments) in 3NF; `0-normalized_schema.mmd`: its ER diagram.
